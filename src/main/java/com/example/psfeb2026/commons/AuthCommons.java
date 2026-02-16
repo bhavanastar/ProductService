@@ -16,7 +16,7 @@ public class AuthCommons {
     public static boolean validateToken(String tokenValue) {
         System.out.println("Validating token");
         try{
-            UserDTO userDTO = restTemplate.getForObject("http://localhost:8080/users/validate/" + tokenValue,
+            UserDTO userDTO = restTemplate.getForObject("http://localhost:9000/users/validate/" + tokenValue,
                     UserDTO.class);
             if(userDTO == null) {
                 return false;
